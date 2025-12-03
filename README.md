@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 👋 Hi, I'm **Triston Aloyssius Marta**
 
 🎯 **Data Science & Statistics Graduate**\
